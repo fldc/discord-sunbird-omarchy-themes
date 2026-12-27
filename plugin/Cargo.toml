@@ -1,0 +1,14 @@
+[package]
+name = "omarchy-themes"
+edition = "2024"
+version = "1.0.0"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+sunbird-sdk = { git = "https://github.com/sunbird-tools/sunbird.git", rev = "836e0fd0b1f9fcd0f60eaea05a55f3182291bada" }
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(sunbird_dev)'] }
